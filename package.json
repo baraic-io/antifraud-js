@@ -1,0 +1,19 @@
+{
+  "name": "@baraiq/antifraud-js",
+  "version": "0.0.1",
+  "description": "Baraiq Antifraud SDK for JavaScript",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node test/manual-integration.js"
+  },
+  "keywords": [
+    "antifraud",
+    "sdk",
+    "baraiq"
+  ],
+  "author": "Baraiq",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.0"
+  }
+}
